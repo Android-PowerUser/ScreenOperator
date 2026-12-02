@@ -1,10 +1,10 @@
 {
   "formatVersion": 2,
   "apiVersion": 4,
-  "version": "20261202-015032-c740cfc",
-  "id": "978492b6499936ef222fe1217dab23a016ca9ac6ab71ad50e92f1bfb81e3d956",
-  "fingerprint": "75a9393a5191b6972a4da3801b55f7c1c2a9894e504b73fc0e189481475c84ba",
-  "codeTime": 1796175633,
+  "version": "20261202-020939-a9f8e04",
+  "id": "1bb07592bf67c192d48f060bb94d80d525bbb1f5e7322a5c8e98508385453bb9",
+  "fingerprint": "4cd83c3727442f43e05b4f32bcfb134e61f75d75d8b8c904774d1c15623edb86",
+  "codeTime": 1796176682,
   "extraParentFirst": [],
   "boot": {
     "file": "blobs/boot-9f4660a4e2c7.jar",
@@ -32,9 +32,9 @@
     },
     {
       "key": "app-root",
-      "file": "blobs/app-root-521fb26335bc.jar",
-      "sha256": "521fb26335bc94b9e3945ca296c2b1a0d9ec11fee4c35e8a2d3f6973dcb7a664",
-      "size": 237102
+      "file": "blobs/app-root-c8da605465c0.jar",
+      "sha256": "c8da605465c03457f3ab5b46badf159da4f22f31686583132b48bb0377160499",
+      "size": 238975
     },
     {
       "key": "app-service",
