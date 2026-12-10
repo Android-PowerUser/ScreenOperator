@@ -40,4 +40,4 @@ Updates on GitHub are much faster and features are never restricted by Play Stor
 If you in your Google account identified as under 18, Google is (unreasonably) denying you the API key. Use Freedom subscription as a workaround.
 
 #### Other
-There are real Windows 11 smartphones at [nolimits](https://nolimits-smartphones.bigcartel.com/)
+There are real Windows 11 smartphones at [nolimits](https://nolimits-smartphones.bigcartel.com/).
