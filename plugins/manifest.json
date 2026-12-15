@@ -1,10 +1,10 @@
 {
   "formatVersion": 2,
   "apiVersion": 4,
-  "version": "20261215-114513-c38f024",
-  "id": "0d184e9d3a991fb155f5cf8d9cfe8ccf7c54673eb3a2b4d90db0824436c46d14",
-  "fingerprint": "e05bc5cf31a124ed9980cd22f9ce80ade413ea8d4e71d72d278d10a704509867",
-  "codeTime": 1797334616,
+  "version": "20261215-133143-5064064",
+  "id": "9ac7b89e5d1fe8ff674e2d0c5d3e1ffee3b705194c073989f96d2b3f9441395a",
+  "fingerprint": "f66d73a6a91cc3a8ff2a59b4020373cc77a8d1d92c09c709a55ce57887cd62b5",
+  "codeTime": 1797341052,
   "extraParentFirst": [],
   "boot": {
     "file": "blobs/boot-9f4660a4e2c7.jar",
@@ -14,9 +14,9 @@
   "shards": [
     {
       "key": "app-feature",
-      "file": "blobs/app-feature-120e35e04386.jar",
-      "sha256": "120e35e04386c4d30c8a02140115eb01fd6ed3608e13a7630b5f47557f8570c2",
-      "size": 79718
+      "file": "blobs/app-feature-315f6bc896a4.jar",
+      "sha256": "315f6bc896a4ed4cdc460defef041546b9dda656c0eecef683f849d1cc097276",
+      "size": 79736
     },
     {
       "key": "app-network",
